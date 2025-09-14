@@ -1,0 +1,2 @@
+# ConversationalAI+RAG
+Conversational AI with RAG (Retrieval-Augmented Generation) combines a powerful language model with external knowledge retrieval to provide context-aware, accurate responses. In this setup, we use the Gemini LLM for generating human-like text and HuggingFace embeddings to convert documents into vector representations, enabling the system to search and retrieve relevant information dynamically before answering user queries
